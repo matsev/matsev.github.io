@@ -22,7 +22,7 @@ gem "minimal-mistakes-jekyll", "~> 4.28.1"
 group :jekyll_plugins do
   gem "jekyll-archives", "~> 2.3.0"
   gem "jekyll-include-cache", "~> 0.3.2"
-  gem "jekyll-octicons", "~> 19.43.0"
+  gem "jekyll-octicons", "~> 19.44.0"
 end
 
 # Windows and JRuby does not include zoneinfo files, so bundle the tzinfo-data gem
